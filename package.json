@@ -1,0 +1,6 @@
+{
+  "name":"desert-kingdoms","private":true,"version":"1.0.0","type":"module",
+  "scripts":{"dev":"vite","build":"vite build","preview":"vite preview","server":"node server/index.js"},
+  "dependencies":{"three":"^0.169.0","ws":"^8.18.0"},
+  "devDependencies":{"vite":"^5.4.0"}
+}
